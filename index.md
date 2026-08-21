@@ -1,3 +1,8 @@
+---
+layout: default
+title: Luther Stanton
+---
+
 # Luther Stanton
 
 Principal Software Architect
