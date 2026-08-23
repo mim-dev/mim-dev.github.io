@@ -3,9 +3,10 @@
     --reading-width: 780px;
     --text-color: #1f2933;
     --muted-color: #667085;
-    --link-color: #173f67;
+    --link-color: #4a4f55;
     --border-color: #d9dee7;
     --background-color: #ffffff;
+     --background-color: #fffff8;
 }
 
 * {
@@ -89,14 +90,7 @@ hr {
 }
 
 .site-title {
-    color: var(--text-color);
-    font-size: 1.1rem;
-    font-weight: 650;
-    text-decoration: none;
-}
-
-.site-title {
-    color: var(--link-color);
+    color: #4a4f55;
     font-size: 1.1rem;
     font-weight: 650;
     text-decoration: none;
@@ -115,6 +109,37 @@ hr {
 
 .site-nav a:hover {
     color: var(--text-color);
+}
+
+.article-content {
+    max-width: var(--reading-width);
+    margin: 0 auto;
+}
+
+.site-footer {
+    border-top: 1px solid var(--border-color);
+    margin-top: 4rem;
+}
+
+.site-footer-inner {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 1.5rem;
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #4a4f55;
+}
+
+.site-footer a {
+    color: #4a4f55;
+    text-decoration: none;
+}
+
+.site-footer-inner a + a::before {
+    content: "|";
+    margin: 0 1rem;
+    color: var(--border-color);
 }
 
 @media (max-width: 600px) {
