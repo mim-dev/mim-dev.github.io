@@ -9,7 +9,7 @@ title: Luther Stanton
 
 I am a software architect and engineer with a career spanning enterprise systems, mobile platforms, financial technology, IoT, and software that interacts with physical devices. I design systems that bridge applications, services, and physical devices, with particular emphasis on secure communication and well-defined interfaces. Much of my recent work has focused on SDKs and services that discover, configure, and communicate with devices using technologies such as Bluetooth Low Energy and NFC.
 
-My interest in these systems predates my software career. I earned a degree in Electrical Engineering from Lehigh University through an Army ROTC scholarship and subsequently served four years on active duty as an airborne-qualified communications officer. That experience established an interest in communications and systems that has remained a recurring theme throughout my career.
+My interest in these systems predates my software career. I earned a degree in Electrical Engineering from Lehigh University through an Army ROTC scholarship and subsequently served four years on active duty as an airborne-qualified communications officer. Those experiences established an interest in systems and communications that has remained a recurring theme throughout my career.
 
 After leaving active duty, I began working in enterprise software and consulting, developing systems for organizations across the financial, insurance, hospitality, and other industries. As mobile computing emerged as an important application platform in the late 2000s, my work moved increasingly toward iOS and Android development and eventually toward the infrastructure and SDKs supporting those platforms.
 
