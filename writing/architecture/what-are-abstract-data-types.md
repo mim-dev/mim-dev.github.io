@@ -7,7 +7,7 @@ permalink: /writing/architecture/what-are-abstract-data-types/
 
 # What are Abstract Data Types
 
-An Abstract Data Type (ADT) is a conceptual model that specifies the behavior of an element independently of its implementation. Rather than describing *how* something is implemented, it describes *what* operations are available and the semantics those operations must satisfy. Although often introduced using familiar data structures such as stacks and queues, the same principles apply equally well to larger software abstractions.  
+An Abstract Data Type (ADT) is a conceptual model that specifies the behavior of an element independently of its implementation. Rather than describing *how* something is implemented, it describes, from the perspective of the consumer, *what* operations are available and the semantics those operations must satisfy. Although often introduced using familiar data structures such as stacks and queues, the same principles apply equally well to larger software abstractions.  
 
 Historically, ADTs emerged from work on **formal specification** and **specification of data abstraction**, where precise behavioral descriptions were used both to reason about correctness and to guide implementations that were correct by construction.  These efforts were presented by Barbara Liskov and Stephen Zilles in their 1975 publication *Specification Techniques for Data Abstractions*.
 
@@ -17,7 +17,7 @@ An ADT defines the externally observable behavior of an abstraction, allowing co
 
 Throughout this series, I will view an ADT through three related elements:
 
-- **Abstract State** - the information that defines the current state of the abstraction.
+- **State** - the information that describes the ADT any a given point in time.
 - **Operations** - the behaviors that observe or transform that state.
 - **Constraints** - the rules that must remain true as operations are applied.
 
