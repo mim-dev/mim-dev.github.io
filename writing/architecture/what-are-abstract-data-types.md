@@ -11,7 +11,7 @@ An Abstract Data Type (ADT) is a conceptual model that specifies the behavior of
 
 Historically, ADTs emerged from work on **formal specification** and **specification of data abstraction**, where precise behavioral descriptions were used both to reason about correctness and to guide implementations that were correct by construction.  These efforts were presented by Barbara Liskov and Stephen Zilles in their 1975 publication *Specification Techniques for Data Abstractions*.
 
-An ADT typically defines a domain, the operations that may be performed on that domain, and the invariants those operations must preserve.  An ADT is not itself a programming language type.  It is a specification that may be realized by one or more concrete types.
+An ADT typically defines a domain, the operations that may be performed on that domain, and the invariants those operations must preserve.  An ADT is not itself a programming language type. It is a specification that may be realized by one or more concrete types.
 
 An ADT defines the externally observable behavior of an abstraction, allowing consumers to reason about what it does without needing to understand how it is implemented.
 

@@ -47,9 +47,9 @@ Architectural authority for an enterprise SDK ecosystem governing secure BLE dev
 **Secure Payment Systems & Device SDKs**
 *2017 – 2021 | Philadelphia, PA*
 
-Architected mobile-side EMV transaction systems supporting secure communication between applications, heterogeneous Ingenico payment terminals, and payment-processing infrastructure.
+Architected and led implementation of iOS mobile EMV Level 3 transaction systems supporting secure communication between applications, heterogeneous Ingenico payment terminals, and payment-processing infrastructure.
 
-* Designed the deterministic execution model governing the complete card-present transaction lifecycle from terminal activation through cryptogram generation and gateway authorization response.
+* Designed the deterministic execution model governing the complete card-present transaction lifecycle from terminal activation through EMV processing, gateway authorization, final terminal decision, and receipt generation.
 * Modeled byte-level EMV TLV parsing and terminal command normalization across divergent payment-terminal firmware implementations.
 * Abstracted BLE and TCP/IP transport differences behind a unified SDK interface, isolating transaction workflows from terminal-specific communication details.
 * Defined terminal-to-gateway trust boundaries and secure propagation of encrypted card data into HSM-backed payment infrastructure.
