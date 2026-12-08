@@ -1,6 +1,6 @@
 :root {
     --content-width: 1180px;
-    --reading-width: 780px;
+    --reading-width: 960px;
     --text-color: #1f2933;
     --muted-color: #667085;
     --link-color: #4a4f55;
@@ -153,4 +153,78 @@ hr {
         flex-wrap: wrap;
         gap: 0.75rem 1.25rem;
     }
+}
+
+/* Code block presentation */
+pre {
+    background-color: #f2f0eb;
+    border: 1px solid #dcd8d0;
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+    font-size: 0.85em;
+    font-weight: normal;
+    line-height: 1.5;
+    overflow-x: auto;
+}
+
+pre code {
+    font-size: inherit;
+    font-weight: inherit;
+    background: transparent;
+}
+
+/* Rouge syntax highlighting */
+
+/* Comments */
+.highlight .c,
+.highlight .c1,
+.highlight .cm,
+.highlight .cs {
+    color: #48703b;
+    font-style: italic;
+}
+
+/* Keywords and storage classes */
+.highlight .k,
+.highlight .kc,
+.highlight .kd,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr,
+.highlight .kt {
+    color: #7035a0;
+}
+
+/* Preprocessor directives */
+.highlight .cp,
+.highlight .cpf {
+    color: #7035a0;
+}
+
+/* Numeric literals */
+.highlight .m,
+.highlight .mi,
+.highlight .mf,
+.highlight .mh,
+.highlight .mo {
+    color: #a05a18;
+}
+
+/* Strings and character literals */
+.highlight .s,
+.highlight .s1,
+.highlight .s2,
+.highlight .sc,
+.highlight .se {
+    color: #287044;
+}
+
+/* Function names */
+.highlight .nf {
+    color: #245a9c;
+}
+
+/* Blockquote presentation */
+blockquote {
+    font-style: italic;
 }

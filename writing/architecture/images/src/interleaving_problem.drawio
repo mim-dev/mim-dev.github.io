@@ -1,0 +1,46 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="F8GC4wfEkKzm31BM70EA">
+    <mxGraphModel dx="657" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e4j3lKnW-GlPwnMbZRIt-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#D8C9EF,#D8C9EF);fillColor=light-dark(#F3EFFB,#F3EFFB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#493761,#493761);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;AT+RESET\r\n&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="165" x="180" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="e4j3lKnW-GlPwnMbZRIt-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#64449B,#64449B);fillColor=light-dark(#8464BB,#8464BB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#FFFFFF,#FFFFFF);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;RESET COMPLETE\r\n&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="180" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#493761;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Producer A - Command echo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="220" x="180" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#493761;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Producer B - Command response&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="250" x="180" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#64449B,#64449B);fillColor=light-dark(#8464BB,#8464BB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#FFFFFF,#FFFFFF);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;RESET COMPLETE\r\n&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="290" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#D8C9EF,#D8C9EF);fillColor=light-dark(#F3EFFB,#F3EFFB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#493761,#493761);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;AT+RESET\r\n&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="180" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#493761;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Interleaved output&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="180" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#493761;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Serialized output - no interleaving&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="240" x="180" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#64449B,#64449B);fillColor=light-dark(#8464BB,#8464BB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#FFFFFF,#FFFFFF);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;RESE&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="50" x="231" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#D8C9EF,#D8C9EF);fillColor=light-dark(#F3EFFB,#F3EFFB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#493761,#493761);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;AT+RE&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="50" x="180" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#D8C9EF,#D8C9EF);fillColor=light-dark(#F3EFFB,#F3EFFB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#493761,#493761);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;SET\r\n&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="281" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="2l1DLggbntvqnDWpy_JP-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;gradientColor=light-dark(#64449B,#64449B);fillColor=light-dark(#8464BB,#8464BB);strokeColor=light-dark(#927BB7,#927BB7);gradientDirection=south;fontColor=light-dark(#FFFFFF,#FFFFFF);shadow=1;arcSize=5;strokeWidth=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;T COMPLETE\r\n&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="125" x="341" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
